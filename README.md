@@ -37,6 +37,10 @@ Use your own local paths after downloading the Kaggle datasets:
 - `--tabular-target`: `price_range`
 - `--image-dir`: path to Intel image folder containing class subfolders
 
+## GitHub Repository
+
+https://github.com/Hussain-shahg/ML-Model-Comparison
+
 ## Quick validation mode
 
 You can validate the full pipeline without Kaggle data using:
